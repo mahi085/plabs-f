@@ -1,0 +1,60 @@
+import { format, subDays, subYears } from 'date-fns'
+const firstNames = [
+  'Aarav',
+  'Priya',
+  'Rahul',
+  'Ananya',
+  'Vikram',
+  'Sneha',
+  'Arjun',
+  'Kavya',
+  'Rohan',
+  'Neha',
+  'Aditya',
+  'Ishita',
+  'Karan',
+  'Pooja',
+  'Varun',
+  'Meera',
+  'Nikhil',
+  'Riya',
+  'Siddharth',
+  'Aditi',
+]
+const lastNames = [
+  'Sharma',
+  'Patel',
+  'Mehta',
+  'Iyer',
+  'Gupta',
+  'Nair',
+  'Reddy',
+  'Shah',
+  'Kapoor',
+  'Joshi',
+]
+export const mockPatients = Array.from({ length: 100 }, (_, i) => {
+  const firstName = firstNames[i % firstNames.length]
+  const lastName = lastNames[(i + Math.floor(i / 20)) % lastNames.length]
+  return {
+    id: `PT-${1001 + i}`,
+    firstName,
+    lastName,
+    name: `${firstName} ${lastName}`,
+    dob: format(subYears(new Date(), 19 + (i % 57)), 'yyyy-MM-dd'),
+    gender: i % 2 ? 'Female' : 'Male',
+    bloodGroup: ['O+', 'A+', 'B+', 'AB+', 'O-', 'B-'][i % 6],
+    phone: `+91 90000 ${String(10000 + i)}`,
+    email: `${firstName.toLowerCase()}.${i + 1}@patient.example`,
+    address: `${12 + i}, ${['Park Avenue', 'Lake View Road', 'MG Road', 'Shanti Nagar'][i % 4]}`,
+    city: ['Mumbai', 'Pune', 'Bengaluru', 'Delhi', 'Ahmedabad'][i % 5],
+    state: ['Maharashtra', 'Maharashtra', 'Karnataka', 'Delhi', 'Gujarat'][i % 5],
+    pin: ['400001', '411001', '560001', '110001', '380001'][i % 5],
+    date: format(subDays(new Date(), i < 10 ? 0 : i < 25 ? 1 : i % 60), 'yyyy-MM-dd'),
+    emergency: `+91 90001 ${String(10000 + i)}`,
+    doctorId: `DOC-${1001 + (i % 15)}`,
+    notes: i % 7 ? '' : 'Fictional follow-up visit. Demo data only.',
+    status: i % 13 === 0 ? 'Inactive' : 'Active',
+    photo: '',
+  }
+})

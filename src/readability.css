@@ -1,0 +1,528 @@
+/* Readable controls and dense data, at every viewport. */
+.report-custom-footer {
+  font-size: 12px;
+  color: #8a9db0;
+  line-height: 1.7;
+  margin-top: 24px;
+}
+.dashboard-bottom-grid > div,
+.page-content > *,
+.settings-layout > div {
+  min-width: 0;
+}
+.nav-item {
+  font-size: 13px;
+}
+.workspace-identity strong {
+  font-size: 12px;
+}
+.workspace-identity small {
+  font-size: 11px;
+}
+.nav-label {
+  font-size: 10px;
+}
+.help-card strong {
+  font-size: 12px;
+}
+.help-card small {
+  font-size: 10px;
+}
+.sidebar-foot {
+  font-size: 10px;
+}
+.breadcrumb {
+  font-size: 13px;
+}
+.profile-button strong {
+  font-size: 12px;
+}
+.profile-button small {
+  font-size: 11px;
+}
+.global-search {
+  font-size: 12px;
+}
+.eyebrow {
+  font-size: 10px;
+}
+.page-heading h1 {
+  font-size: 28px;
+}
+.page-heading p {
+  font-size: 14px;
+  color: #8392a6;
+}
+.btn {
+  font-size: 13px;
+}
+.active-tab {
+  font-size: 13px;
+}
+.live-label {
+  font-size: 11px;
+}
+.stat-top {
+  font-size: 13px;
+}
+.stat-footer {
+  font-size: 11px;
+  color: #8d9cae;
+}
+.stat-change {
+  font-size: 10px;
+}
+.mini-stat small {
+  font-size: 10px;
+}
+.mini-stat strong {
+  font-size: 18px;
+}
+.card-heading h2 {
+  font-size: 16px;
+}
+.card-heading p {
+  font-size: 12px;
+  color: #8e9eb1;
+}
+.chart-headline > span,
+.chart-legend,
+.donut-label span {
+  font-size: 12px;
+}
+.donut-legend > div {
+  font-size: 12px;
+}
+.donut-legend small {
+  font-size: 11px;
+}
+.card-heading .select-wrap select,
+.chart-period {
+  font-size: 12px;
+}
+.section-heading h2 {
+  font-size: 16px;
+}
+.section-heading p,
+.small-label {
+  font-size: 12px;
+}
+.text-button {
+  font-size: 13px;
+}
+.table-tabs button {
+  font-size: 12px;
+}
+.data-compact th {
+  font-size: 11px;
+}
+.data-compact td,
+.data-compact .person-cell strong,
+.data-compact .test-cell,
+.data-compact .amount {
+  font-size: 12px;
+}
+.data-compact .person-cell small,
+.data-compact .test-cell small {
+  font-size: 10px;
+}
+.data-compact .badge {
+  font-size: 10px;
+}
+.activity-card .card-heading h2 {
+  font-size: 15px;
+}
+.activity-live {
+  font-size: 10px;
+}
+.activity-item p {
+  font-size: 12px;
+}
+.activity-item div > span,
+.activity-item small {
+  font-size: 10px;
+}
+.popular-test-grid strong {
+  font-size: 12px;
+}
+.popular-test-grid small {
+  font-size: 10px;
+}
+.care-note p {
+  font-size: 12px;
+}
+.care-note > span:last-child {
+  font-size: 9px;
+}
+.app-footer {
+  font-size: 10px;
+}
+.search-input > input {
+  font-size: 13px;
+}
+.select-wrap select,
+.overview-date .select-wrap select {
+  font-size: 12px;
+}
+th {
+  font-size: 12px;
+}
+td,
+.person-cell strong,
+.test-cell,
+.test-name-cell strong {
+  font-size: 13px;
+}
+.person-cell small,
+.cell-secondary,
+.test-name-cell small,
+.test-cell small {
+  font-size: 11px;
+}
+.badge,
+.category-badge,
+.plan-badge {
+  font-size: 11px;
+}
+.pagination {
+  font-size: 12px;
+}
+.count-pill {
+  font-size: 11px;
+}
+.form-field > label {
+  font-size: 14px;
+}
+.form-field > input,
+.form-field textarea,
+.form-field .select-wrap select {
+  font-size: 14px;
+  min-height: 42px;
+}
+.field-hint,
+.field-error {
+  font-size: 12px;
+}
+.section-label {
+  font-size: 12px;
+}
+.modal-header p,
+.info-banner {
+  font-size: 13px;
+}
+.detail-grid dt {
+  font-size: 12px;
+}
+.detail-grid dd {
+  font-size: 14px;
+}
+.test-picker strong,
+.test-picker b {
+  font-size: 13px;
+}
+.test-picker small {
+  font-size: 11px;
+}
+.booking-totals > div {
+  font-size: 14px;
+}
+.report-demo-stamp {
+  font-size: 12px;
+}
+.report-document header p,
+.report-patient p,
+.report-test td,
+.report-test th,
+.report-notes p,
+.report-notes small {
+  font-size: 12px;
+}
+.report-test h3 {
+  font-size: 15px;
+}
+.report-notes strong {
+  font-size: 13px;
+}
+.result-flag {
+  font-size: 11px;
+}
+.result-editor td,
+.result-editor th,
+.result-editor td input {
+  font-size: 13px;
+}
+.pricing-card p,
+.pricing-card li {
+  font-size: 12px;
+}
+.plan-limits span {
+  font-size: 11px;
+}
+.notification-item h3 {
+  font-size: 15px;
+}
+.notification-item p {
+  font-size: 14px;
+}
+.notification-item div > span {
+  font-size: 12px;
+}
+.settings-navigation > button,
+.data-settings h3,
+.preference-toggles strong {
+  font-size: 14px;
+}
+.data-settings p,
+.preference-toggles small {
+  font-size: 13px;
+}
+.auth-story-body > p {
+  font-size: 16px;
+}
+.auth-benefits > span {
+  font-size: 12px;
+}
+.auth-kicker {
+  font-size: 11px;
+}
+.floating-card strong {
+  font-size: 13px;
+}
+.floating-card small {
+  font-size: 11px;
+}
+.login-content > .eyebrow {
+  font-size: 10px;
+}
+.login-content > p {
+  font-size: 15px;
+}
+.login-form .form-field > label {
+  font-size: 14px;
+}
+.login-form .form-field > input {
+  font-size: 14px;
+  height: 46px;
+}
+.password-field > button {
+  top: 39px;
+}
+.login-options,
+.login-options > button,
+.demo-heading {
+  font-size: 12px;
+}
+.login-submit {
+  font-size: 14px;
+}
+.demo-heading > span {
+  font-size: 10px;
+}
+.demo-account-buttons strong {
+  font-size: 13px;
+}
+.demo-account-buttons small {
+  font-size: 11px;
+}
+.account-badge {
+  font-size: 10px;
+}
+.demo-accounts > p,
+.demo-accounts code,
+.login-content > .auth-note {
+  font-size: 11px;
+}
+.demo-accounts > p > span {
+  font-size: 10px;
+}
+.auth-footer {
+  font-size: 11px;
+}
+@media (max-width: 1250px) {
+  .workspace-identity strong {
+    font-size: 11px;
+  }
+  .nav-item {
+    font-size: 12px;
+  }
+  .mini-stat small {
+    font-size: 9px;
+  }
+  .mini-stat strong {
+    font-size: 16px;
+  }
+  .mini-stat {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+}
+@media (max-width: 1050px) {
+  .mini-stat {
+    padding-left: 20px;
+  }
+  .mini-stat small {
+    font-size: 11px;
+  }
+  .auth-story-body > p {
+    font-size: 14px;
+  }
+  .auth-benefits > span {
+    font-size: 11px;
+  }
+  .floating-card strong {
+    font-size: 11px;
+  }
+  .floating-card small {
+    font-size: 9px;
+  }
+}
+@media (max-width: 800px) {
+  .nav-item {
+    font-size: 14px;
+  }
+  .auth-kicker {
+    font-size: 9px;
+  }
+  .auth-benefits > span {
+    font-size: 10px;
+  }
+  .floating-card strong {
+    font-size: 9px;
+  }
+  .floating-card small {
+    font-size: 8px;
+  }
+}
+@media (max-width: 580px) {
+  .page-heading h1 {
+    font-size: 27px;
+  }
+  .page-heading p {
+    font-size: 14px;
+  }
+  .stats-grid .stat-card {
+    padding: 14px 12px;
+  }
+  .stat-top {
+    font-size: 12px;
+  }
+  .stat-value {
+    font-size: 28px;
+  }
+  .stat-footer {
+    font-size: 10px;
+    line-height: 1.6;
+  }
+  .stat-change {
+    font-size: 9px;
+  }
+  .sparkline {
+    width: 35px;
+  }
+  .mini-stat {
+    padding-left: 10px;
+  }
+  .mini-stat small {
+    font-size: 9px;
+  }
+  .mini-stat strong {
+    font-size: 16px;
+  }
+  .card-heading h2 {
+    font-size: 15px;
+  }
+  .card-heading p,
+  .section-heading p {
+    font-size: 11px;
+  }
+  .chart-headline > span {
+    font-size: 11px;
+  }
+  .chart-legend {
+    display: none;
+  }
+  .live-label {
+    font-size: 0;
+  }
+  .active-tab {
+    font-size: 12px;
+  }
+  .donut-legend > div {
+    font-size: 11px;
+  }
+  .donut-legend small {
+    font-size: 10px;
+  }
+  .donut-layout {
+    padding: 0 10px;
+    gap: 4px;
+  }
+  .donut-label span {
+    font-size: 10px;
+  }
+  .donut-legend > div {
+    gap: 4px;
+  }
+  .donut-legend small {
+    width: 25px;
+  }
+  .table-tabs {
+    gap: 20px;
+    overflow-x: auto;
+  }
+  .table-tabs button {
+    font-size: 11px;
+  }
+  .popular-test-grid {
+    grid-template-columns: 1fr;
+  }
+  .popular-test-grid strong {
+    font-size: 13px;
+  }
+  .popular-test-grid small {
+    font-size: 11px;
+  }
+  .pagination {
+    font-size: 10px;
+  }
+  .app-footer {
+    font-size: 9px;
+  }
+  .form-field > label {
+    font-size: 13px;
+  }
+  .form-field > input,
+  .form-field textarea,
+  .form-field .select-wrap select {
+    font-size: 13px;
+  }
+  .modal-header p,
+  .info-banner {
+    font-size: 12px;
+  }
+  .detail-grid dd {
+    font-size: 13px;
+  }
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+  .pricing-card {
+    padding: 24px;
+  }
+  .popular-plan-label {
+    font-size: 8px;
+    left: 24px;
+  }
+  .data-compact .test-cell {
+    max-width: 150px;
+  }
+  .notification-item p {
+    font-size: 13px;
+  }
+  .auth-top > span:last-child {
+    font-size: 10px;
+  }
+  .auth-footer {
+    font-size: 10px;
+  }
+}
