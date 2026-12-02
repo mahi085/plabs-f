@@ -23,6 +23,26 @@ npm.cmd run preview
 
 The production build is generated in `dist/`. A static host must rewrite unknown application paths to `index.html` to support React Router’s browser history.
 
+## Deploying and refreshing application routes
+
+The application uses React Router's `BrowserRouter`. A direct visit or refresh at `/login`, `/admin/patients` or `/super-admin/dashboard` must serve `index.html` so React can render the requested page. A missing hosting rewrite causes a server 404 before the application can load.
+
+### Vercel
+
+The project's `vercel.json` configures Vercel's SPA rewrite to `/index.html`, following [Vercel's Vite deployment guidance](https://vercel.com/docs/frameworks/frontend/vite#using-vite-to-make-spas). Commit the file and redeploy the existing Vercel project for the fix to take effect.
+
+In Vercel, the project Root Directory must be the directory containing this `package.json` and `vercel.json`. If the repository starts at `plabs-frontend`, leave the Root Directory at its default. If the repository contains the outer `PLABS` directory, select `plabs-frontend`. Use framework preset **Vite**, build command `npm run build`, and output directory `dist`.
+
+Vercel uses `vercel.json`; `.htaccess` is for Apache hosting.
+
+### Apache / cPanel
+
+`public/.htaccess` is automatically copied to `dist/.htaccess` by `npm run build`. Upload the **contents** of `dist/`, including the hidden `.htaccess` file, to the site's document root. Apache must have `mod_rewrite` enabled and permit at least `AllowOverride FileInfo` for that directory. The rules preserve real files, directories and query strings while serving the app for React routes. See [Apache's application routing documentation](https://httpd.apache.org/docs/2.4/rewrite/remapping.html#fallback).
+
+This project is configured for hosting at the domain root. Hosting it under a URL subdirectory also requires matching Vite `base` and React Router `basename` settings.
+
+After deployment, open `/login` directly, sign in, and refresh `/admin/patients` and `/super-admin/dashboard` with their respective demo accounts. These URLs should load the app, and JavaScript/CSS assets should retain their normal content types. The app's existing role guards still apply after a refresh.
+
 ## Demo accounts
 
 | Account     | Email                    | Password    | Workspace                |

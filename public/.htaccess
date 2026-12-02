@@ -1,0 +1,13 @@
+# Vite copies this file into dist/. Deploy it alongside index.html.
+# Requires Apache 2.4 with mod_rewrite and AllowOverride FileInfo enabled.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Serve existing files and directories normally, including built assets.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+
+  # Let React Router handle direct links and browser refreshes.
+  # The relative destination keeps the request URL and query string intact.
+  RewriteRule ^ index.html [END]
+</IfModule>
